@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.advocu.black-hole-scope",
+  "name": "Black Hole Scope",
+  "version": "1.1.2",
+  "author": "Suyash Verma",
+  "description": "Black holes in the bar: an icon-only Gargantua Disc mark that opens four pages (Closest, Latest, Supermassives, Candidates), from a bundled offline snapshot.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Black Hole Scope",
+    "category": "Info",
+    "defaultSection": "right",
+    "allowMultiple": false,
+    "defaults": {
+      "showNames": true,
+      "hologram": false
+    },
+    "schema": [
+      {
+        "key": "showNames",
+        "type": "boolean",
+        "label": "Show black hole names on the map (Space)",
+        "defaultValue": true
+      },
+      {
+        "key": "hologram",
+        "type": "boolean",
+        "label": "Start in hologram mode (G)",
+        "defaultValue": false
+      }
+    ],
+    "description": "Icon-only Gargantua Disc mark (lensing ring with a tilted accretion disc); opens four pages: Closest, Latest, Supermassives, Candidates.",
+    "aliases": [
+      "black holes",
+      "blackhole",
+      "galaxy",
+      "space"
+    ]
+  },
+  "license": "MIT"
+}
