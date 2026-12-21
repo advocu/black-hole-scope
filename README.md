@@ -90,8 +90,24 @@ Sources include ESA Gaia DR4, the BlackCAT catalogue of X-ray binary black holes
 
 ## Install
 
-Copy this folder into your Omarchy plugins folder and enable the **Black Hole Scope** bar widget, or use Omarchy's plugin commands. No extra packages or permissions are needed.
+```sh
+omarchy plugin add https://github.com/advocu/black-hole-scope --enable
+```
+
+The widget goes to the right side of the bar. Or copy this folder into `~/.config/omarchy/plugins/io.github.advocu.black-hole-scope` and enable **Black Hole Scope** in Omarchy's bar widget settings.
+
+## Remove
+
+```sh
+omarchy plugin remove io.github.advocu.black-hole-scope
+```
+
+Or delete `~/.config/omarchy/plugins/io.github.advocu.black-hole-scope` and restart the Omarchy shell. The plugin writes no files of its own outside its Omarchy widget settings (`showNames`, `hologram`), so removing it leaves nothing behind.
+
+## Dependencies and permissions
+
+No external packages, no elevated privileges, no hooks, no background programs, and no network access. The plugin is 100% offline using its bundled `blackholes-data.js` snapshot and never modifies Hyprland or Omarchy shell configuration.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE). Official public astronomical catalog sources and citations are documented in [DATA-CREDITS.md](DATA-CREDITS.md).
